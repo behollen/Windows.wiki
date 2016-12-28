@@ -1,4 +1,5 @@
 Welcome to the Windows wiki!
 
-1. 목록1
-- 컨텐츠
+- 목록
+  - 컨텐츠1
+  - 컨텐츠2
